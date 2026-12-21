@@ -37,7 +37,7 @@ function App() {
         <div className="reset">
           <button
             onClick={() => {
-              setCounter(counter(0));
+              setCounter(0);
             }}
           >
             reset
